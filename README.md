@@ -12,7 +12,7 @@
 
 # 💫 About Me
 
-🌱 Currently learning **React.js**
+🌱 Currently learning Advanced **Node.js**
 
 💻 Building Backend Projects using **Node.js, Express & MySQL**
 
@@ -52,12 +52,6 @@
 
 <p>
 <img src="https://skillicons.dev/icons?i=js,html,css" />
-</p>
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,tailwind,vite" />
 </p>
 
 ### Backend
