@@ -1,160 +1,37 @@
-<h1 align="center">Hi 👋, I'm Ankita</h1>
+## Hi, I'm Ankita Patel
 
-<h3 align="center">
-🚀 Aspiring Full Stack Developer | JavaScript Enthusiast | Node.js Developer
-</h3>
+**Node.js Backend Developer (Fresher)** based in New Delhi. I build REST APIs with Node.js, Express.js, MongoDB and MySQL, with a focus on clean structure, secure authentication and proper validation.
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&color=00F7FF&center=true&vCenter=true&width=600&lines=JavaScript+Developer;Node.js+%7C+Express.js;MySQL+Developer;Learning+React.js;Always+Learning+New+Things+🚀" />
-</p>
+Currently looking for a **Backend / Node.js Developer** role. Available to join immediately.
 
----
+### Tech Stack
 
-# 💫 About Me
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-🌱 Currently learning Advanced **Node.js**
+### Featured Projects
 
-💻 Building Backend Projects using **Node.js, Express & MySQL**
+| Project | What it does | Stack |
+|---|---|---|
+| [E-commerce Backend API](https://github.com/ankitapatelanki/ecommerce-backend-api) | Online store API with admin role-based access, cart, orders and automatic stock management | Node.js, Express, MongoDB, Mongoose, JWT, Joi |
+| [TaskFlow API](https://github.com/ankitapatelanki/Task-Flow) | Multi-user task manager (Trello-like) with projects, nested tasks and ownership-based authorization | Node.js, Express, MySQL, JWT, Joi |
+| [Book Management API](https://github.com/ankitapatelanki/book-management-api) | Users manage their own books and review any book, with ownership checks on every write | Node.js, Express, MySQL, JWT |
+| [User Notes API](https://github.com/ankitapatelanki/user-notes-api) | Notes API with JWT login, raw SQL in a DAO layer and a ready Postman collection | Node.js, Express, MySQL, Joi |
 
-🚀 Passionate about JavaScript & Web Development
+### What I Focus On
 
-📚 Solving coding problems every day
+- REST API design with proper HTTP methods and status codes
+- JWT authentication, bcrypt hashing and role-based / ownership-based authorization
+- Request validation (Joi) and centralized error handling
+- Clean MVC structure: routes, controllers, middleware, validators
 
-🎯 Goal: Become a Full Stack Developer
+### Connect
 
-⚡ Fun Fact: I love turning ideas into real applications.
-
----
-
-# 🌐 Connect With Me
-
-<p align="left">
-
-<a href="https://github.com/ankitapatelanki">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://www.linkedin.com/ankitapatelanki">
-<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:ankitapatel11068@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail"/>
-</a>
-
-</p>
-
----
-
-# 💻 Tech Stack
-
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=js,html,css" />
-</p>
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql" />
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
-</p>
-
----
-
-# 🚀 Featured Projects
-
-## 📚 Book Management System
-
-Backend REST API built using
-
-- Node.js
-- Express.js
-- MySQL
-- JWT Authentication
-- Joi Validation
-
----
-
-## ✅ Task Flow
-
-Task Management Backend
-
-Features
-
-- User Authentication
-- CRUD Operations
-- JWT
-- Pagination
-- Filters
-- MySQL Database
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ankitapatelanki&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=ankitapatelanki&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitapatelanki&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ankitapatelanki&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ankitapatelanki&theme=onedark&row=1&column=6"/>
-
-</p>
-
----
-
-# ✨ Quote
-
-<p align="center">
-
-> "Code. Learn. Build. Repeat. 🚀"
-
-</p>
-
----
-
-<p align="center">
-
-### Thanks for visiting my profile ❤️
-
-<img src="https://komarev.com/ghpvc/?username=ankitapatelanki&label=Profile%20Views&color=0e75b6&style=flat"/>
-
-</p>
+[LinkedIn](https://linkedin.com/in/ankitapatelanki) | ankitapatel11068@gmail.com
